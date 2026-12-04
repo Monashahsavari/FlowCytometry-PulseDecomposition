@@ -1,0 +1,8 @@
+{
+  "samples": 11000,
+  "duration_s": 0.000616,
+  "detected_pulses": 36,
+  "pulses_above_0.025": 33,
+  "count_rate_above_0.025_per_s": 53571.42857142857,
+  "reference_concentration_per_ml": 165555555.55555555
+}

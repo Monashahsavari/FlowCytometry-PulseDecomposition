@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.xls
+venv/
+
+*.mat
+*.xlsx
+!data/irf/IRF.xlsx
+!data/measurements/3^-3/20230512-0017_1.mat
+!data/measurements/3^-3/20230512-0017_2.mat
+examples/example_peaks.csv
