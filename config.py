@@ -24,7 +24,8 @@ noise_std = 0.0006336088959402889
 segment_overlap = 50
 
 # %% Input and output directories
-irf_calibration_dir = 'data/irf'
-irf_import_dir = r'D:\PhD\Manuscript\Journals\07062024-need for speed\Manuscript\2026\Submission\Cytometry part A\FacsCanto-algorithm'
-signal_data_dir = r'D:\PhD\Manuscript\Journals\07062024-need for speed\Manuscript\2026\Submission\Cytometry part A\FacsCanto-algorithm\3^-02'
-analysis_dir = 'data/measurements'
+
+irf_calibration_dir = "data/irf"
+irf_import_dir = "data/irf"
+signal_data_dir = "data/signals"
+analysis_dir = "data/measurements"
