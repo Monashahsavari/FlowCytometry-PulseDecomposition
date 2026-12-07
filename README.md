@@ -30,7 +30,6 @@ The `data/` directory contains experimental signals and the corresponding IRF fo
 
 - Stock concentration: 4.47 × 10⁹ particles/mL
 - Expected diluted concentration: 1.66 × 10⁸ particles/mL
-- Total measurement duration: approximately 1 s
 - Sampling interval: 56 ns
 
 To run the example:
