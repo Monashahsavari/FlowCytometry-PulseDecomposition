@@ -4,7 +4,7 @@
 filter_order = 5
 cutoff_frequency = 1.5 * 10**6  # Cutoff frequency of the filter (hz)
 lower_amplitude_gate = 0.02
-upper_amplitude_gate = 0.07
+upper_amplitude_gate = 0.49
 irf_half_window = 80
 # %% Signal decomposition parameters
 segment_length = 160
